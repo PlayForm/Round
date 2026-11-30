@@ -33,7 +33,7 @@
 		"@types/node": "26.6.7",
 		"autoprefixer": "10.7.0",
 		"cssnano": "9.9.0",
-		"postcss": "8.5.33",
+		"postcss": "8.5.34",
 		"postcss-combine-duplicated-selectors": "11.0.0",
 		"postcss-combine-media-query": "2.1.0",
 		"postcss-import": "17.0.1",
