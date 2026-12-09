@@ -29,7 +29,7 @@
 	},
 	"devDependencies": {
 		"@tauri-apps/cli": "2.13.0",
-		"turbo": "2.11.13"
+		"turbo": "2.11.14"
 	},
 	"packageManager": "pnpm@12.16.1",
 	"engines": {
